@@ -1,4 +1,4 @@
-![Project Title Banner](Github.png)
+![Project Title Banner](Banner.svg)
 
 
 # J.A.Y.V.I.S
