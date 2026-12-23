@@ -1,4 +1,4 @@
-![Project Title Banner](Banner.svg)
+![Project Title Banner](banner.svg)
 
 
 # J.A.Y.V.I.S
