@@ -38,8 +38,6 @@ J.A.Y.V.I.S is currently in V6 of its development cycle.
 - Vocal speech communication using Microsoft David
 - Transparency Mode for hidden app readability (still active as of v3)
 
----
-
 ### v2
 #### Improved Security And Functionality.
 [Watch Demo (v2)](https://www.youtube.com/watch?v=miybxQSFNl4)
@@ -48,8 +46,6 @@ J.A.Y.V.I.S is currently in V6 of its development cycle.
 - Hands-off conversation functionality
 - 2-factor authentication & Windows Hello integration
 - Expanded context for time-based responses
-
----
 
 ### v3
 #### The UI Redesign And Inference Update.
@@ -79,8 +75,6 @@ J.A.Y.V.I.S is currently in V6 of its development cycle.
 - Custom greeting after conversations end
 - System-wide, user-dependent context
 
----
-
 ### v4
 #### The Agentic Update. 
 
@@ -99,8 +93,6 @@ J.A.Y.V.I.S is currently in V6 of its development cycle.
 - Tool calling
 - Major performance overhaul and UI refinements
 
----
-
 ### v5
 #### The JVE Update.
 
@@ -112,6 +104,7 @@ J.A.Y.V.I.S is currently in V6 of its development cycle.
 - Its own local server, with caching to avoid recomputing prior tokens
 - Intended to replace the llama.cpp engine used previously
 
+---
 
 ### Access
 
