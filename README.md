@@ -17,7 +17,7 @@ J.A.Y.V.I.S is a personal AI assistant project, aiming to bring features from on
 
 ## Development Stage
 
-J.A.Y.V.I.S is currently in V5 of its development cycle. A feature drop video regarding V4 and V5 will be made once V5 is finalized. 
+J.A.Y.V.I.S is currently in V6 of its development cycle. 
 
 ---
 
@@ -100,6 +100,18 @@ J.A.Y.V.I.S is currently in V5 of its development cycle. A feature drop video re
 - Major performance overhaul and UI refinements
 
 ---
+
+### v5
+#### The JVE Update.
+
+**Features:**
+
+- JVE stands for J.A.Y.V.I.S Engine
+- Written from the ground up in C
+- Custom model loader, tokenizer, sampler and AVX2 kernels
+- Its own local server, with caching to avoid recomputing prior tokens
+- Intended to replace the llama.cpp engine used previously
+
 
 ### Access
 
